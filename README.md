@@ -25,7 +25,6 @@
 
 ## Featured Projects
 - [**LLM-Inference-Engine**](https://github.com/joezhuo2/LLM-Inference-Engine): C++/CUDA engine serving TinyLlama 1.1B on a laptop RTX 5060, [1.15–1.29× faster than llama.cpp](https://github.com/joezhuo2/LLM-Inference-Engine#results) on the same weights, decoding at 93% of GPU memory bandwidth at batch 1 (paged KV cache, continuous batching, CUDA Graphs).
-- [**ObjectPoolLinter**](https://github.com/joezhuo2/ObjectPoolLinter): C# Roslyn analyzer that detects heap allocations and object pool misuse in Unity hot paths, following helper calls up to three deep, with code fixes that rewrite them to pooled calls.
 - [**Halo**](https://github.com/joezhuo2/halo): Ultra-lightweight native code editor written in Rust with egui on OpenGL.
 
 #### 🏆 Hackathons
@@ -43,6 +42,7 @@
 - [**interrogate-skill**](https://github.com/joezhuo2/interrogate-skill): Claude Code plugin that makes Claude ask clarifying questions before it builds.
 - [**visual-pass-skill**](https://github.com/joezhuo2/visual-pass-skill): Claude Code plugin that makes Claude inspect the UI it just built or changed for errors and inconsistencies.
 - [**unity debug log viewer**](https://github.com/joezhuo2/unity-debug-log-viewer): Console utility for inspecting Unity logs at runtime.
+- [**ObjectPoolLinter**](https://github.com/joezhuo2/ObjectPoolLinter): C# Roslyn analyzer that detects heap allocations and object pool misuse in Unity hot paths, following helper calls up to three deep, with code fixes that rewrite them to pooled calls.
 
 #### 📈 Applications & Systems
 - [**tickr**](https://github.com/joezhuo2/tickr): Cross-platform Rust/Tauri desktop stock ticker with system-tray integration, global hotkeys, and an on-demand chart window.
