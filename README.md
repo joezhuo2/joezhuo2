@@ -26,7 +26,7 @@
 ## Featured Projects
 - [**LLM-Inference-Engine**](https://github.com/joezhuo2/LLM-Inference-Engine): C++/CUDA engine serving TinyLlama 1.1B on a laptop RTX 5060, [1.15–1.29× faster than llama.cpp](https://github.com/joezhuo2/LLM-Inference-Engine#results) on the same weights, decoding at 93% of GPU memory bandwidth at batch 1 (paged KV cache, continuous batching, CUDA Graphs).
 - [**Halo**](https://github.com/joezhuo2/halo): Ultra-lightweight native code editor written in Rust with egui on OpenGL.
-- [**Nova**](https://github.com/joezhuo2/nova): Lightweight native Windows GUI for Claude Code agents.
+- [**Nova**](https://github.com/joezhuo2/nova): Lightweight spatial command center for AI coding agents
 
 #### 🏆 Hackathons
 - [**elevait**](https://github.com/joezhuo2/biohacks-mcmaster): Adaptive care dashboard for ALS foot drop monitoring and gait forecasting. **1st place (general), BioHacks McMaster 2026.**
