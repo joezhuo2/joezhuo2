@@ -19,7 +19,7 @@
 > 🚀 **Focus:** AI inference systems, static analysis, dev tools.\
 > 🛠️ **Core Stack:** C++, CUDA, Rust, C#\
 > 🎯 **Seeking:** Summer 2027 SWE & AI Inference/Systems internships\
-> 🎲 **Side Quests:** shipped a [crab?](https://github.com/joezhuo2/crawde) that watches Claude Code sessions, a [plugin](https://github.com/joezhuo2/stop-yap) to stop ai from yapping, and a [Unity roguelite](https://github.com/joezhuo2/Anamnesis).
+> 🎲 **Side Quests:** shipped a [crab?](https://github.com/joezhuo2/crawde) that watches claude and a [unity roguelite](https://github.com/joezhuo2/Anamnesis)
 <br clear="right" />
 
 ## Featured Projects
