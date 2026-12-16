@@ -5,7 +5,6 @@
     <img src="profile/banner-dark.gif" alt="Joe Zhuo, C++ / CUDA inference" width="100%" />
   </picture>
 </a>
-<sub><i>Live batched token decoding from my custom C++/CUDA inference engine. Each column represents an independent sequence.</i></sub>
 
 ---
 
@@ -19,24 +18,25 @@
 
 > 🚀 **Focus:** AI inference systems, static analysis, dev tools.\
 > 🛠️ **Core Stack:** C++, CUDA, Rust, C#\
-> 🎯 **Seeking:** Summer 2027 SWE & AI Inference/Systems internships
-
+> 🎯 **Seeking:** Summer 2027 SWE & AI Inference/Systems internships\
+> 🎲 **Side Quests:** shipped a [crab?](https://github.com/joezhuo2/crawde) that watches Claude Code sessions, a [plugin](https://github.com/joezhuo2/stop-yap) to stop ai from yapping, and a [Unity roguelite](https://github.com/joezhuo2/Anamnesis).
 <br clear="right" />
 
 ## Featured Projects
-- [**LLM-Inference-Engine**](https://github.com/joezhuo2/LLM-Inference-Engine): C++/CUDA engine serving TinyLlama 1.1B on a laptop RTX 5060, [1.15–1.29× faster than llama.cpp](https://github.com/joezhuo2/LLM-Inference-Engine#results) on the same weights, decoding at 93% of GPU memory bandwidth at batch 1 (paged KV cache, continuous batching, CUDA Graphs).
-- [**Halo**](https://github.com/joezhuo2/halo): Ultra-lightweight native code editor written in Rust with egui on OpenGL.
-- [**Nova**](https://github.com/joezhuo2/nova): Lightweight spatial command center for AI coding agents
-- [**tickr**](https://github.com/joezhuo2/tickr): Lightweight desktop stock watcher with deep analysis.
-- [**CrystalOS**](https://github.com/joezhuo2/crystal-os): Lightweight personal productivity dashboard built from modular workflow widgets.
+- [**LLM-Inference-Engine**](https://github.com/joezhuo2/LLM-Inference-Engine): C++/CUDA engine serving TinyLlama 1.1B on a laptop RTX 5060, [1.29× faster than llama.cpp](https://github.com/joezhuo2/LLM-Inference-Engine#results) on the same weights, decoding at 93% of GPU memory bandwidth at batch 1 (paged KV cache, continuous batching, CUDA Graphs).
+- [**halo**](https://github.com/joezhuo2/halo): native code editor in Rust + egui
+- [**nova**](https://github.com/joezhuo2/nova): space themed command center for managing ai swarms
+- [**tickr**](https://github.com/joezhuo2/tickr): desktop stock watcher with deep analysis
+- [**CrystalOS**](https://github.com/joezhuo2/crystal-os): lightweight personal productivity app with every integration
+
+<details>
+<summary><b>check out my other cool builds</b></summary>
 
 #### 🏆 Hackathons
 - [**elevait**](https://github.com/joezhuo2/biohacks-mcmaster): Adaptive care dashboard for ALS foot drop monitoring and gait forecasting. **1st place (general), BioHacks McMaster 2026.**
 - [**Multi-POV Research War Room**](https://github.com/joezhuo2/htv-papier-challenge): Hack the Valley 11 solo build: an autonomous agent tunes a Triton GPU kernel to 2.6× over naive under competing speed and precision goals, with code, not the model, judging every result.
+- [**money-makers**](https://github.com/joezhuo2/microsoft-hackathon-inside-the-game): Football tracking pipeline that turns raw tracking data into events, stats and key moments, replayed as a live overlay with AI analysis checked against the data.
 
-<details>
-<summary><b>View More Projects (Dev Tools, Apps, Game Dev)</b></summary>
-  
 #### 🛠️ Developer Tools & CLI Extensions
 - [**crystal-design**](https://github.com/joezhuo2/crystal-design): Component and animation library for React.
 - [**crawde**](https://github.com/joezhuo2/crawde): Desktop pet monitoring Claude Code CLI sessions with task completion alerts.
@@ -49,7 +49,6 @@
 
 #### 📈 Applications & Systems
 - [**omniscience**](https://github.com/joezhuo2/omniscience): Dynamic Island–style monitor for CPU, RAM, GPU, disk and network, no admin rights needed.
-- [**money-makers**](https://github.com/joezhuo2/microsoft-hackathon-inside-the-game): Football tracking pipeline that turns raw tracking data into events, stats and key moments, replayed as a live overlay with AI analysis checked against the data.
 - [**crystal-converter**](https://github.com/joezhuo2/crystal-converter): Utility for converting and editing files.
 
 #### 🎮 Game Dev & Simulations
