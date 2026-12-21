@@ -28,7 +28,7 @@
 - [**halo**](https://github.com/joezhuo2/halo): native code editor in Rust + egui
 - [**nova**](https://github.com/joezhuo2/nova): space themed command center for managing ai swarms
 - [**tickr**](https://github.com/joezhuo2/tickr): desktop stock watcher with deep analysis
-- [**CrystalOS**](https://github.com/joezhuo2/crystal-os): lightweight personal productivity app with every integration
+- [**luma**](https://github.com/joezhuo2/luma): lightweight personal productivity app with every integration
 
 <details>
 <summary><b>check out my other cool builds</b></summary>
