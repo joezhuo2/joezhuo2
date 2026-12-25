@@ -39,17 +39,14 @@
 - [**money-makers**](https://github.com/joezhuo2/microsoft-hackathon-inside-the-game): Football tracking pipeline that turns raw tracking data into events, stats and key moments, replayed as a live overlay with AI analysis checked against the data.
 
 #### 🛠️ Developer Tools & CLI Extensions
+- [**skills**](https://github.com/joezhuo2/skills): List of claude skills that I made and use.
 - [**crystal-design**](https://github.com/joezhuo2/crystal-design): Component and animation library for React.
-- [**crawde**](https://github.com/joezhuo2/crawde): Desktop pet monitoring Claude Code CLI sessions with task completion alerts.
-- [**delegate-skills**](https://github.com/joezhuo2/delegate-skills): Subagent routing across multiple AI providers for Claude Code.
-- [**stop-yap**](https://github.com/joezhuo2/stop-yap): Claude Code plugin restricting verbosity and over-explaining.
-- [**interrogate-skill**](https://github.com/joezhuo2/interrogate-skill): Claude Code plugin that makes Claude ask clarifying questions before it builds.
-- [**visual-pass-skill**](https://github.com/joezhuo2/visual-pass-skill): Claude Code plugin that makes Claude inspect the UI it just built or changed for errors and inconsistencies.
 - [**unity debug log viewer**](https://github.com/joezhuo2/unity-debug-log-viewer): Console utility for inspecting Unity logs at runtime.
 - [**ObjectPoolLinter**](https://github.com/joezhuo2/ObjectPoolLinter): C# Roslyn analyzer that detects heap allocations and object pool misuse in Unity hot paths, following helper calls up to three deep, with code fixes that rewrite them to pooled calls.
 
 #### 📈 Applications & Systems
 - [**omniscience**](https://github.com/joezhuo2/omniscience): Dynamic Island–style monitor for CPU, RAM, GPU, disk and network, no admin rights needed.
+- [**crawde**](https://github.com/joezhuo2/crawde): Desktop pet monitoring Claude Code CLI sessions with task completion alerts.
 - [**crystal-converter**](https://github.com/joezhuo2/crystal-converter): Utility for converting and editing files.
 
 #### 🎮 Game Dev & Simulations
