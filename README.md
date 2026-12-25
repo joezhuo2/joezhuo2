@@ -25,7 +25,7 @@
 
 ## Featured Projects
 - [**LLM-Inference-Engine**](https://github.com/joezhuo2/LLM-Inference-Engine): C++/CUDA engine serving TinyLlama 1.1B on a laptop RTX 5060, [1.29× faster than llama.cpp](https://github.com/joezhuo2/LLM-Inference-Engine#results) on the same weights, decoding at 93% of GPU memory bandwidth at batch 1 (paged KV cache, continuous batching, CUDA Graphs).
-- [**halo**](https://github.com/joezhuo2/halo): native code editor in Rust + egui
+- [**halo**](https://halo-editor.vercel.app): native code editor in Rust + egui
 - [**nova**](https://github.com/joezhuo2/nova): space themed command center for managing ai swarms
 - [**tickr**](https://github.com/joezhuo2/tickr): desktop stock watcher with deep analysis
 - [**luma**](https://github.com/joezhuo2/luma): lightweight personal productivity app with every integration
