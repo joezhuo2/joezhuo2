@@ -27,7 +27,6 @@
 - [**LLM-Inference-Engine**](https://github.com/joezhuo2/LLM-Inference-Engine): C++/CUDA engine serving TinyLlama 1.1B and Qwen2.5 1.5B on a laptop RTX 5060, [1.17× llama.cpp's throughput](https://github.com/joezhuo2/LLM-Inference-Engine#results) on TinyLlama at 16 requests, decoding at 90% of GPU memory bandwidth at batch 1 (paged KV cache, continuous batching, CUDA Graphs).
 - [**halo**](https://halo-editor.vercel.app): native code editor in Rust + egui that opens a window in 59 ms, no Electron
 - [**nova**](https://github.com/joezhuo2/nova): native Rust app for running and watching Claude, Codex and Gemini coding agents in one window
-- [**elevait**](https://github.com/joezhuo2/biohacks-mcmaster): care dashboard for ALS foot drop monitoring, **1st place (general), BioHacks McMaster 2026**
 
 <details>
 <summary><b>check out my other cool builds</b></summary>
@@ -44,6 +43,8 @@
 - [**ObjectPoolLinter**](https://github.com/joezhuo2/ObjectPoolLinter): C# Roslyn analyzer that detects heap allocations and object pool misuse in Unity hot paths, following helper calls up to three deep, with code fixes that rewrite them to pooled calls.
 
 #### 📈 Applications & Systems
+- [**tickr**](https://github.com/joezhuo2/tickr): desktop stock watcher with deep analysis tools
+- [**luna**](https://github.com/joezhuo2/luna): lightweight personal productivity app with every integration
 - [**omniscience**](https://github.com/joezhuo2/omniscience): Dynamic Island–style monitor for CPU, RAM, GPU, disk and network, no admin rights needed.
 - [**crawde**](https://github.com/joezhuo2/crawde): Desktop pet monitoring Claude Code CLI sessions with task completion alerts.
 - [**crystal-converter**](https://github.com/joezhuo2/crystal-converter): Utility for converting and editing files.
