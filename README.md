@@ -18,17 +18,16 @@
 
 > 🚀 **Focus:** AI inference systems, static analysis, dev tools.\
 > 🛠️ **Core Stack:** C++, CUDA, Rust, C#\
-> 🎯 **Seeking:** Summer 2027 SWE & AI Inference/Systems internships\
+> 🎯 **Seeking:** AI inference/systems roles, full-time or Summer 2027 internships\
 > 🎲 **Side Quests:** shipped a [crab?](https://github.com/joezhuo2/crawde) that watches claude and a [unity roguelite](https://github.com/joezhuo2/Anamnesis)
 
 <br clear="right" />
 
 ## Featured Projects
-- [**LLM-Inference-Engine**](https://github.com/joezhuo2/LLM-Inference-Engine): C++/CUDA engine serving TinyLlama 1.1B on a laptop RTX 5060, [1.29× faster than llama.cpp](https://github.com/joezhuo2/LLM-Inference-Engine#results) on the same weights, decoding at 93% of GPU memory bandwidth at batch 1 (paged KV cache, continuous batching, CUDA Graphs).
-- [**halo**](https://halo-editor.vercel.app): native code editor in Rust + egui
-- [**nova**](https://github.com/joezhuo2/nova): space themed command center for managing ai swarms
-- [**tickr**](https://github.com/joezhuo2/tickr): desktop stock watcher with deep analysis
-- [**luna**](https://github.com/joezhuo2/luma): lightweight personal productivity app with every integration
+- [**LLM-Inference-Engine**](https://github.com/joezhuo2/LLM-Inference-Engine): C++/CUDA engine serving TinyLlama 1.1B and Qwen2.5 1.5B on a laptop RTX 5060, [1.17× llama.cpp's throughput](https://github.com/joezhuo2/LLM-Inference-Engine#results) on TinyLlama at 16 requests, decoding at 90% of GPU memory bandwidth at batch 1 (paged KV cache, continuous batching, CUDA Graphs).
+- [**halo**](https://halo-editor.vercel.app): native code editor in Rust + egui that opens a window in 59 ms, no Electron
+- [**nova**](https://github.com/joezhuo2/nova): native Rust app for running and watching Claude, Codex and Gemini coding agents in one window
+- [**elevait**](https://github.com/joezhuo2/biohacks-mcmaster): care dashboard for ALS foot drop monitoring, **1st place (general), BioHacks McMaster 2026**
 
 <details>
 <summary><b>check out my other cool builds</b></summary>
