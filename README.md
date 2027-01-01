@@ -45,6 +45,7 @@
 #### 📈 Applications & Systems
 - [**tickr**](https://github.com/joezhuo2/tickr): desktop stock watcher with deep analysis tools
 - [**luna**](https://github.com/joezhuo2/luna): lightweight personal productivity app with every integration
+- [**vela**](https://github.com/joezhuo2/vela): browser for AI agents focused on reducing time and token costs
 - [**omniscience**](https://github.com/joezhuo2/omniscience): Dynamic Island–style monitor for CPU, RAM, GPU, disk and network, no admin rights needed.
 - [**crawde**](https://github.com/joezhuo2/crawde): Desktop pet monitoring Claude Code CLI sessions with task completion alerts.
 - [**crystal-converter**](https://github.com/joezhuo2/crystal-converter): Utility for converting and editing files.
@@ -54,5 +55,11 @@
 - [**clashmate**](https://github.com/joezhuo2/Clashmate): Java chess variant engine where each piece has its own ability.
 - [**supermarket simulation**](https://github.com/joezhuo2/Supermarket-Simulation): Java queue simulation analyzing customer flow and wait bottlenecks.
 - [**Wynncraft ingredient tracker**](https://github.com/joezhuo2/ingredient-tracker): Web analytics tool for MMORPG drop yields and route optimization.
+
+#### 🎨 Frontend & UI
+- [**premium-feel-demos**](https://github.com/joezhuo2/premium-feel-demos): polished web demos for my projects
+- [**blackhole-animation**](https://github.com/joezhuo2/blackhole-animation): Interactive black hole and gravitational lensing web animation
+- [**koi-dusk-animation**](https://github.com/joezhuo2/koi-dusk-animation): Ambient dusk-lit koi web pond animation 
+- [**tree-animation**](https://github.com/joezhuo2/tree-animation): Seasonal tree change animation
 
 </details>
